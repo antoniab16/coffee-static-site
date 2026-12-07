@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Reading Corner Café is a welcoming neighborhood coffee shop serving carefully roasted coffee and fresh pastries."
+    />
+    <title>Reading Corner Café</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark coffee-navbar sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#home">
+          <i class="bi bi-cup-hot-fill me-2" aria-hidden="true"></i>
+          Reading Corner Café
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavigation"
+          aria-controls="mainNavigation"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavigation">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+            <li class="nav-item"><a class="nav-link" href="#story">Our Story</a></li>
+            <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="#visit">Visit Us</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section id="home" class="hero-section">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+              <p class="eyebrow">Small-batch coffee · Made daily</p>
+              <h1>Live the words.<br /><span>Taste the coffee.</span></h1>
+              <p class="hero-text">
+                A welcoming neighborhood café that offers tasty coffee,
+                cozy reading corners and good reasons to stay a little longer.
+              </p>
+              <a href="#menu" class="btn btn-coffee btn-lg">Explore the menu</a>
+            </div>
+            <div class="col-lg-6">
+              <img
+                class="hero-image"
+                src="https://images.unsplash.com/photo-1558210834-473f430c09ac?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D&amp;fit=crop&amp;w=1200&amp;q=85"
+                alt="A cup of coffee on a wooden table"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="menu" class="section-padding">
+        <div class="container">
+          <div class="section-heading text-center">
+            <p class="eyebrow">Made with care</p>
+            <h2>Featured from the bar</h2>
+            <p>
+              People's favorites from our menu.
+            </p>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-md-4">
+              <article class="coffee-card h-100">
+                <img
+                  src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?auto=format&amp;fit=crop&amp;w=800&amp;q=85"
+                  alt="Fresh espresso in a white cup"
+                  loading="lazy"
+                />
+                <div class="card-body">
+                  <h3>Enemies to Lovers Espresso</h3>
+                  <p>
+                    A bold and rich espresso shot with a hint of chocolate and
+                    caramel notes, feeling like a story of love and rivalry in every sip.
+                  </p>
+                  <strong>€2.80</strong>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="coffee-card h-100">
+                <img
+                  src="https://plus.unsplash.com/premium_photo-1674327105076-36c4419864cf?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D&amp;fit=crop&amp;w=800&amp;q=85"
+                  alt="Latte with decorative foam"
+                  loading="lazy"
+                />
+                <div class="card-body">
+                  <h3>The Chosen One Cappuccino</h3>
+                  <p>
+                    Our speciality drink, a perfect blend of roasted coffee and steamed milk, topped with a delicate layer of foam, making every sip feel like destiny.
+                  </p>
+                  <strong>€4.60</strong>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="coffee-card h-100">
+                <img
+                  src="https://images.unsplash.com/photo-1621221814631-e8bfdabd5ca4?q=80&w=987&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D&amp;fit=crop&amp;w=800&amp;q=85"
+                  alt="Iced coffee with milk"
+                  loading="lazy"
+                />
+                <div class="card-body">
+                  <h3> Second Chance Iced Caramel Latte</h3>
+                  <p>
+                    A refreshing iced latte with a swirl of caramel, perfect for those who believe in second chances and sweet endings.
+                  </p>
+                  <strong>€4.20</strong>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="story" class="story-section section-padding">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+              <img
+                class="story-image"
+                src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&amp;fit=crop&amp;w=1100&amp;q=85"
+                alt="Warm and welcoming coffee shop interior"
+                loading="lazy"
+              />
+            </div>
+            <div class="col-lg-6">
+              <p class="eyebrow">Our story</p>
+              <h2>A small café with big dreams and a passion for great coffee.</h2>
+              <p>
+                Reading Corner Café began with a simple idea: coffee should be enjoyed with a good book.
+                Our beans are carefully selected and roasted to bring out the best flavors, and our shelves are stacked with an array of literary treasures.
+              </p>
+              <p>
+                If you love coffee, books, and a welcoming atmosphere, we invite you to visit us and experience the Reading Corner Café difference for yourself.
+              </p>
+              <a href="#visit" class="btn btn-outline-coffee">Plan your visit</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-padding">
+        <div class="container">
+          <div class="section-heading text-center">
+            <p class="eyebrow">Why people return</p>
+            <h2>The Reading Corner Café difference</h2>
+          </div>
+          <div class="row g-4 text-center">
+            <div class="col-md-4">
+              <div class="feature-box">
+                <i class="bi bi-fire" aria-hidden="true"></i>
+                <h3>Freshly roasted</h3>
+                <p>
+                  Our beans are selected for clarity, balance, and a memorable
+                  cup every time.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="feature-box">
+                <i class="bi bi-book" aria-hidden="true"></i>
+                <h3>Book sharing</h3>
+                <p>
+                  Take a book, leave a book. Our shelves are stocked with
+                  stories waiting to be discovered.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="feature-box">
+                <i class="bi bi-heart" aria-hidden="true"></i>
+                <h3>Comfort and community</h3>
+                <p>
+                  A welcoming space to relax, read, and connect with fellow
+                  coffee and book lovers.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" class="section-padding">
+        <div class="container">
+          <div class="section-heading text-center">
+            <p class="eyebrow">Inside the café</p>
+            <h2>A little look around</h2>
+          </div>
+          <div class="row g-3 gallery-grid">
+            <div class="col-6 col-md-3">
+              <img
+                src="https://images.unsplash.com/photo-1615324606662-5d6d2ae148f0?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D&amp;fit=crop&amp;w=700&amp;q=85"
+                alt="Coffee beans and brewing equipment"
+                loading="lazy"
+              />
+            </div>
+            <div class="col-6 col-md-3">
+              <img
+                src="https://images.unsplash.com/photo-1630239037684-0753a96a082f?q=80&w=1035&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D&amp;fit=crop&amp;w=700&amp;q=85"
+                alt="Coffee shop seating area"
+                loading="lazy"
+              />
+            </div>
+            <div class="col-6 col-md-3">
+              <img
+                src="https://plus.unsplash.com/premium_photo-1682096860502-ac3cbdc357e3?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D&amp;fit=crop&amp;w=700&amp;q=85"
+                alt="Pastry and coffee on a café table"
+                loading="lazy"
+              />
+            </div>
+            <div class="col-6 col-md-3">
+              <img
+                src="https://images.unsplash.com/photo-1495774856032-8b90bbb32b32?auto=format&amp;fit=crop&amp;w=700&amp;q=85"
+                alt="Barista preparing coffee"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonial-section section-padding">
+        <div class="container">
+          <div class="section-heading text-center">
+            <p class="eyebrow">Kind words</p>
+            <h2>From our regulars</h2>
+          </div>
+          <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <div class="testimonial-card text-center">
+                  <i class="bi bi-quote" aria-hidden="true"></i>
+                  <p>
+                    “Second Chance Iced Caramel Latte tastes like a summer day in a cup. I can't get enough of it.”
+                  </p>
+                  <strong>— CC.</strong>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <div class="testimonial-card text-center">
+                  <i class="bi bi-quote" aria-hidden="true"></i>
+                  <p>
+                    “Beautiful athmosphere, calm music, and the friendliest people
+                    behind the counter.”
+                  </p>
+                  <strong>— Diana L.</strong>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <div class="testimonial-card text-center">
+                  <i class="bi bi-quote" aria-hidden="true"></i>
+                  <p>
+                    “The perfect place to read and enjoy a really
+                    good espresso.”
+                  </p>
+                  <strong>— Antonia B.</strong>
+                </div>
+              </div>
+            </div>
+            <button
+              class="carousel-control-prev"
+              type="button"
+              data-bs-target="#testimonialCarousel"
+              data-bs-slide="prev"
+            >
+              <span class="carousel-control-prev-icon"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-bs-target="#testimonialCarousel"
+              data-bs-slide="next"
+            >
+              <span class="carousel-control-next-icon"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="visit" class="visit-section section-padding">
+        <div class="container">
+          <div class="row g-4">
+            <div class="col-lg-6">
+              <p class="eyebrow">Come say hello</p>
+              <h2>Your next coffee is closer than you think.</h2>
+              <p>
+                Find us beside the Lake Park, near Iulius Mall. We look forward to welcoming you to our café!
+              </p>
+              <a
+                class="btn btn-coffee"
+                href="https://maps.app.goo.gl/ayjMyeSBsmtjCz5v7"
+                target="_blank"
+                rel="noopener"
+              >
+                Get directions
+              </a>
+            </div>
+            <div class="col-lg-6">
+              <div class="contact-card">
+                <p><i class="bi bi-geo-alt-fill" aria-hidden="true"></i>Între Lacuri</p>
+                <p>
+                  <i class="bi bi-clock-fill" aria-hidden="true"></i>
+                  Monday–Friday: 7:00–18:00<br />
+                  Saturday: 8:00–17:00<br />
+                  Sunday: 12:30-16:00
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer-section">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <p class="mb-0">© 2026 Reading Corner Café.</p>
+          </div>
+          <div class="col-lg-6 text-lg-end social-links">
+            <a href="mailto:hello@readingcornercafe.example" aria-label="Email">
+              <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+            </a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
